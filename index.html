@@ -1,0 +1,1084 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TMT Wholesale and Retail | Women's Shoes</title>
+
+<style>
+:root {
+  --black: #171313;
+  --rose: #b76e79;
+  --pink: #f8e9ec;
+  --gold: #c9a45c;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fffafa;
+  color: #292323;
+  line-height: 1.6;
+}
+
+header {
+  background: var(--black);
+  color: white;
+  padding: 18px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+  color: var(--gold);
+  letter-spacing: 2px;
+}
+
+.logo span {
+  display: block;
+  font-size: 11px;
+  color: white;
+  letter-spacing: 4px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.hero {
+  min-height: 540px;
+  display: flex;
+  align-items: center;
+  padding: 65px 8%;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,.78), rgba(0,0,0,.18)),
+    url("https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=1600")
+    center/cover;
+  color: white;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.hero h1 {
+  font-size: clamp(40px, 6vw, 68px);
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: var(--gold);
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 28px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--rose);
+  color: white;
+  padding: 13px 24px;
+  text-decoration: none;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  margin: 5px;
+}
+
+.btn:hover {
+  background: #92515c;
+}
+
+.btn-dark {
+  background: var(--black);
+}
+
+section {
+  padding: 65px 7%;
+  scroll-margin-top: 90px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-title h2 {
+  font-size: 32px;
+  color: var(--black);
+}
+
+.section-title p {
+  color: #777;
+}
+
+.categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+}
+
+.category {
+  background: var(--pink);
+  text-align: center;
+  padding: 30px 15px;
+  border-radius: 8px;
+}
+
+.category h3 {
+  color: var(--rose);
+  margin-bottom: 8px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
+  gap: 23px;
+}
+
+.product {
+  background: white;
+  border-radius: 9px;
+  overflow: hidden;
+  box-shadow: 0 3px 15px rgba(0,0,0,.09);
+  padding-bottom: 18px;
+  text-align: center;
+  transition: transform .2s;
+}
+
+.product:hover {
+  transform: translateY(-5px);
+}
+
+.product img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  background: var(--pink);
+}
+
+.product h3 {
+  margin: 12px 5px 3px;
+  font-size: 17px;
+}
+
+.product p {
+  color: #777;
+  font-size: 13px;
+}
+
+.price {
+  color: var(--rose);
+  font-size: 21px;
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+.about {
+  background: var(--pink);
+}
+
+.about-content {
+  max-width: 950px;
+  margin: auto;
+  text-align: center;
+}
+
+.about-content p {
+  margin: 15px 0;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.info-card {
+  padding: 25px;
+  background: white;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.info-card h3 {
+  color: var(--rose);
+  margin-bottom: 10px;
+}
+
+.order-area {
+  max-width: 800px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 3px 18px rgba(0,0,0,.08);
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 13px;
+  margin: 8px 0 16px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+}
+
+label {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+#cart {
+  background: var(--pink);
+  padding: 18px;
+  margin: 20px 0;
+  border-radius: 8px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid #e6cbd0;
+}
+
+.cart-total {
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--rose);
+  margin-top: 15px;
+}
+
+.contact {
+  background: var(--black);
+  color: white;
+  text-align: center;
+}
+
+.contact h2 {
+  color: var(--gold);
+}
+
+.contact p {
+  margin: 12px 0;
+}
+
+.location-box {
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+}
+
+.map {
+  width: 100%;
+  height: 350px;
+  border: 0;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+footer {
+  background: #0d0b0b;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  font-size: 13px;
+}
+
+@media(max-width:700px) {
+  header {
+    justify-content: center;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  nav a {
+    font-size: 11px;
+  }
+
+  .hero {
+    min-height: 450px;
+  }
+
+  section {
+    padding: 45px 5%;
+  }
+
+  .order-area {
+    padding: 18px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    TMT
+    <span>WHOLESALE & RETAIL</span>
+  </div>
+
+  <nav>
+    <a href="#home">HOME</a>
+    <a href="#catalogue">CATALOGUE</a>
+    <a href="#shopping">SHOP ONLINE</a>
+    <a href="#wholesale">WHOLESALE</a>
+    <a href="#retail">RETAIL</a>
+    <a href="#about">ABOUT</a>
+    <a href="#contact">CONTACT</a>
+    <a href="#location">LOCATION</a>
+  </nav>
+</header>
+
+<!-- HOME PAGE -->
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <h1>Step Into <span>Style</span></h1>
+
+    <p>
+      Welcome to TMT Wholesale and Retail.
+      Discover beautiful, fashionable and elegant
+      women's shoes at affordable prices.
+    </p>
+
+    <a href="#catalogue" class="btn">
+      EXPLORE OUR COLLECTION
+    </a>
+
+    <a href="#shopping" class="btn btn-dark">
+      SHOP ONLINE
+    </a>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+
+<section>
+  <div class="section-title">
+    <h2>Discover Our Collections</h2>
+    <p>Fashion, comfort and elegance in every step.</p>
+  </div>
+
+  <div class="categories">
+
+    <div class="category">
+      <h3>👠 High Heels</h3>
+      <p>Elegant heels for special occasions.</p>
+    </div>
+
+    <div class="category">
+      <h3>👟 Sneakers</h3>
+      <p>Fashionable everyday footwear.</p>
+    </div>
+
+    <div class="category">
+      <h3>🥿 Flats</h3>
+      <p>Comfortable shoes for everyday wear.</p>
+    </div>
+
+    <div class="category">
+      <h3>👢 Boots</h3>
+      <p>Stylish footwear for every season.</p>
+    </div>
+
+    <div class="category">
+      <h3>👡 Sandals</h3>
+      <p>Beautiful sandals for different occasions.</p>
+    </div>
+
+    <div class="category">
+      <h3>✨ Party Shoes</h3>
+      <p>Trendy styles for special occasions.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CATALOGUE -->
+
+<section id="catalogue">
+
+  <div class="section-title">
+    <h2>Our Shoe Catalogue</h2>
+    <p>Explore 25 beautiful women's shoe styles.</p>
+    <p>All displayed prices are sample prices in US dollars.</p>
+  </div>
+
+  <div class="products" id="productList"></div>
+
+</section>
+
+<!-- ONLINE SHOPPING -->
+
+<section id="shopping" class="about">
+
+  <div class="section-title">
+    <h2>Shop Online With TMT</h2>
+    <p>Select your shoes and order directly through WhatsApp.</p>
+  </div>
+
+  <div class="order-area">
+
+    <h3>🛍️ Your Shopping Basket</h3>
+
+    <div id="cart">
+      Your basket is currently empty.
+    </div>
+
+    <button class="btn btn-dark" onclick="clearCart()">
+      CLEAR BASKET
+    </button>
+
+    <h3 style="margin-top:25px;">
+      Customer Delivery Information
+    </h3>
+
+    <form onsubmit="sendOrder(event)">
+
+      <label>Full Name</label>
+      <input id="customerName" type="text"
+      required placeholder="Enter your full name">
+
+      <label>WhatsApp / Contact Number</label>
+      <input id="customerPhone" type="tel"
+      required placeholder="Enter your phone number">
+
+      <label>Country</label>
+      <input id="country" type="text"
+      required placeholder="e.g. Zimbabwe">
+
+      <label>Delivery Address</label>
+      <textarea id="address" required
+      placeholder="Enter your delivery address"></textarea>
+
+      <label>Delivery Method</label>
+      <select id="delivery">
+        <option>Collection from our shop</option>
+        <option>Local delivery</option>
+        <option>Courier / Transport service</option>
+        <option>International delivery - confirm availability</option>
+      </select>
+
+      <label>Additional Information</label>
+      <textarea id="notes"
+      placeholder="Enter shoe sizes, colours, quantities and other requests"></textarea>
+
+      <button type="submit" class="btn">
+        SEND ORDER TO WHATSAPP
+      </button>
+
+    </form>
+
+    <p style="font-size:12px;color:#777;">
+      Orders are requests and must be confirmed by TMT.
+      Prices, stock availability, payment and delivery
+      charges will be confirmed by the business.
+      Do not submit ID numbers or sensitive documents
+      through this website.
+    </p>
+
+  </div>
+</section>
+
+<!-- WHOLESALE -->
+
+<section id="wholesale">
+
+  <div class="section-title">
+    <h2>Wholesale Department</h2>
+    <p>Quality women's footwear for bulk buyers.</p>
+  </div>
+
+  <div class="info-grid">
+
+    <div class="info-card">
+      <h3>Bulk Purchasing</h3>
+      <p>Customers interested in purchasing shoes in larger quantities can contact our team.</p>
+    </div>
+
+    <div class="info-card">
+      <h3>Wholesale Enquiries</h3>
+      <p>Contact us to discuss available stock, quantities and wholesale prices.</p>
+    </div>
+
+    <div class="info-card">
+      <h3>Transport Arrangements</h3>
+      <p>Delivery and transport arrangements can be discussed directly with our business.</p>
+    </div>
+
+  </div>
+
+  <div style="text-align:center;margin-top:25px;">
+    <a class="btn"
+       href="https://wa.me/263774821410?text=Hello%20TMT%2C%20I%20am%20interested%20in%20wholesale%20purchasing.">
+       ENQUIRE ABOUT WHOLESALE
+    </a>
+  </div>
+
+</section>
+
+<!-- RETAIL -->
+
+<section id="retail" class="about">
+
+  <div class="section-title">
+    <h2>Retail Department</h2>
+    <p>Shopping made simple and convenient.</p>
+  </div>
+
+  <div class="about-content">
+
+    <p>
+      TMT Wholesale and Retail welcomes individual customers
+      looking for beautiful and fashionable women's shoes.
+    </p>
+
+    <p>
+      Customers can visit our physical shop, browse the catalogue
+      or contact us online to enquire about available products.
+    </p>
+
+    <a href="#catalogue" class="btn">VIEW CATALOGUE</a>
+
+    <a href="#shopping" class="btn btn-dark">ORDER ONLINE</a>
+
+  </div>
+
+</section>
+
+<!-- ABOUT US -->
+
+<section id="about">
+
+  <div class="section-title">
+    <h2>About TMT Wholesale and Retail</h2>
+    <p>Fashion and customer satisfaction are our priorities.</p>
+  </div>
+
+  <div class="about-content">
+
+    <p>
+      TMT Wholesale and Retail is a Zimbabwe-based footwear
+      business specialising in women's shoes.
+      We aim to provide customers with fashionable footwear
+      for different occasions.
+    </p>
+
+    <p>
+      Our collection includes heels, sneakers, sandals, boots,
+      flats and other fashionable women's footwear.
+    </p>
+
+    <p>
+      Our business serves both wholesale and retail customers.
+      We also assist customers with delivery arrangements
+      through suitable transport and courier services.
+    </p>
+
+    <p>
+      <strong>FOUNDER AND VISIONARY: Tsitsi Mercy Tsoka</strong>
+    </p>
+
+    <div class="info-grid">
+
+      <div class="info-card">
+        <h3>Our Mission</h3>
+        <p>To provide fashionable footwear and dependable customer service.</p>
+      </div>
+
+      <div class="info-card">
+        <h3>Our Customers</h3>
+        <p>Individual shoppers, retailers and bulk purchasers.</p>
+      </div>
+
+      <div class="info-card">
+        <h3>Our Services</h3>
+        <p>Wholesale sales, retail sales and delivery arrangements.</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact">
+
+  <div class="section-title">
+    <h2>Contact TMT</h2>
+    <p style="color:white;">We would love to hear from you.</p>
+  </div>
+
+  <p><strong>Business:</strong> TMT Wholesale and Retail</p>
+
+  <p><strong>Owner:</strong> TT Messi Tsoka</p>
+
+  <p><strong>Telephone / WhatsApp:</strong> 0774 821 410</p>
+
+  <p>
+    <strong>Address:</strong>
+    Stall 5, Hyper City Mall,
+    73 Cameroon Street, Harare, Zimbabwe.
+  </p>
+
+  <a class="btn" href="https://wa.me/263774821410">
+    CHAT WITH THE OWNER ON WHATSAPP
+  </a>
+
+  <a class="btn btn-dark" href="tel:+263774821410">
+    CALL OUR BUSINESS
+  </a>
+
+</section>
+
+<!-- LOCATION -->
+
+<section id="location">
+
+  <div class="section-title">
+    <h2>Find Our Shop</h2>
+    <p>Visit TMT Wholesale and Retail in Harare, Zimbabwe.</p>
+  </div>
+
+  <div class="location-box">
+
+    <h3>Hyper City Mall</h3>
+
+    <p>
+      Stall 5, 73 Cameroon Street,<br>
+      Harare, Zimbabwe.
+    </p>
+
+    <iframe
+      class="map"
+      src="https://maps.google.com/maps?q=Hyper%20City%20Mall%2C%2073%20Cameroon%20Street%2C%20Harare%2C%20Zimbabwe&output=embed"
+      loading="lazy"
+      title="TMT shop location map">
+    </iframe>
+
+    <a class="btn"
+       target="_blank"
+       rel="noopener"
+       href="https://www.google.com/maps/search/?api=1&query=Hyper+City+Mall%2C+73+Cameroon+Street%2C+Harare%2C+Zimbabwe">
+       GET DIRECTIONS
+    </a>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <h3>TMT WHOLESALE AND RETAIL</h3>
+
+  <p>Fashion. Elegance. Confidence.</p>
+
+  <p>Owned by TT Messi Tsoka</p>
+
+  <p>Harare, Zimbabwe.</p>
+
+  <p>WhatsApp: 0774 821 410</p>
+
+  <p>© 2026 TMT Wholesale and Retail. All Rights Reserved.</p>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// 25 WOMEN'S SHOE PRODUCTS
+
+const products = [
+
+  {
+    name: "Elegant High Heels",
+    price: 15,
+    image: "photo-1543163521-1bf539c55dd2"
+  },
+
+  {
+    name: "Fashion Sneakers",
+    price: 16,
+    image: "photo-1542291026-7eec264c27ff"
+  },
+
+  {
+    name: "Classic Ladies Flats",
+    price: 17,
+    image: "photo-1515347619252-60a4bf4fff4f"
+  },
+
+  {
+    name: "Stylish Women's Boots",
+    price: 18,
+    image: "photo-1608256246200-53e635b5b65f"
+  },
+
+  {
+    name: "Elegant Sandals",
+    price: 19,
+    image: "photo-1562273138-f46be4ebdf33"
+  },
+
+  {
+    name: "Party Heels",
+    price: 20,
+    image: "photo-1535043934128-cf0b28d52f95"
+  },
+
+  {
+    name: "Casual Walking Shoes",
+    price: 21,
+    image: "photo-1495555961986-6d4c1ecb7be3"
+  },
+
+  {
+    name: "Ladies Fashion Shoes",
+    price: 22,
+    image: "photo-1543163521-1bf539c55dd2"
+  },
+
+  {
+    name: "Designer Style Heels",
+    price: 23,
+    image: "photo-1515347619252-60a4bf4fff4f"
+  },
+
+  {
+    name: "Comfort Sandals",
+    price: 24,
+    image: "photo-1562273138-f46be4ebdf33"
+  },
+
+  {
+    name: "Ladies Sport Sneakers",
+    price: 25,
+    image: "photo-1542291026-7eec264c27ff"
+  },
+
+  {
+    name: "Ankle Boots",
+    price: 26,
+    image: "photo-1608256246200-53e635b5b65f"
+  },
+
+  {
+    name: "Office Shoes",
+    price: 27,
+    image: "photo-1535043934128-cf0b28d52f95"
+  },
+
+  {
+    name: "Ladies Summer Flats",
+    price: 28,
+    image: "photo-1495555961986-6d4c1ecb7be3"
+  },
+
+  {
+    name: "Luxury High Heels",
+    price: 29,
+    image: "photo-1543163521-1bf539c55dd2"
+  },
+
+  {
+    name: "Fashion Platform Shoes",
+    price: 30,
+    image: "photo-1515347619252-60a4bf4fff4f"
+  },
+
+  {
+    name: "Ladies Casual Sandals",
+    price: 18,
+    image: "photo-1562273138-f46be4ebdf33"
+  },
+
+  {
+    name: "Elegant Evening Shoes",
+    price: 22,
+    image: "photo-1535043934128-cf0b28d52f95"
+  },
+
+  {
+    name: "Trendy Sport Shoes",
+    price: 25,
+    image: "photo-1542291026-7eec264c27ff"
+  },
+
+  {
+    name: "Fashion Ankle Heels",
+    price: 27,
+    image: "photo-1608256246200-53e635b5b65f"
+  },
+
+  {
+    name: "Ladies Slip-On Shoes",
+    price: 16,
+    image: "photo-1495555961986-6d4c1ecb7be3"
+  },
+
+  {
+    name: "Classic Party Sandals",
+    price: 19,
+    image: "photo-1562273138-f46be4ebdf33"
+  },
+
+  {
+    name: "Modern Ladies Heels",
+    price: 23,
+    image: "photo-1543163521-1bf539c55dd2"
+  },
+
+  {
+    name: "Everyday Fashion Shoes",
+    price: 26,
+    image: "photo-1515347619252-60a4bf4fff4f"
+  },
+
+  {
+    name: "Premium Ladies Sneakers",
+    price: 30,
+    image: "photo-1542291026-7eec264c27ff"
+  }
+
+];
+
+
+// DISPLAY ALL 25 PRODUCTS
+
+const productList = document.getElementById("productList");
+
+products.forEach((product, index) => {
+
+  const card = document.createElement("div");
+
+  card.className = "product";
+
+  const img = document.createElement("img");
+  img.src = "https://images.unsplash.com/" +
+    product.image + "?w=600&auto=format&fit=crop";
+  img.alt = product.name;
+  img.loading = "lazy";
+
+  img.onerror = function() {
+    this.src = "https://placehold.co/600x450/f8e9ec/b76e79?text=Add+Shoe+Photo";
+  };
+
+  const name = document.createElement("h3");
+  name.textContent = product.name;
+
+  const description = document.createElement("p");
+  description.textContent = "Women's footwear";
+
+  const price = document.createElement("div");
+  price.className = "price";
+  price.textContent = "$" + product.price.toFixed(2);
+
+  const button = document.createElement("button");
+  button.className = "btn";
+  button.textContent = "ADD TO ORDER";
+
+  button.addEventListener("click", function() {
+    addProduct(index);
+  });
+
+  card.appendChild(img);
+  card.appendChild(name);
+  card.appendChild(description);
+  card.appendChild(price);
+  card.appendChild(button);
+
+  productList.appendChild(card);
+
+});
+
+
+// SHOPPING BASKET
+
+let cart = [];
+
+function addProduct(index) {
+
+  cart.push(products[index]);
+
+  updateCart();
+
+  alert(products[index].name + " has been added to your basket!");
+
+}
+
+function updateCart() {
+
+  const cartBox = document.getElementById("cart");
+
+  if (cart.length === 0) {
+
+    cartBox.textContent = "Your basket is currently empty.";
+
+    return;
+
+  }
+
+  cartBox.innerHTML = "";
+
+  cart.forEach((item, index) => {
+
+    const row = document.createElement("div");
+    row.className = "cart-item";
+
+    const name = document.createElement("span");
+    name.textContent = (index + 1) + ". " + item.name;
+
+    const price = document.createElement("strong");
+    price.textContent = "$" + item.price.toFixed(2);
+
+    row.appendChild(name);
+    row.appendChild(price);
+
+    cartBox.appendChild(row);
+
+  });
+
+  const total = cart.reduce((sum, item) => sum + item.price, 0);
+
+  const totalDisplay = document.createElement("div");
+  totalDisplay.className = "cart-total";
+  totalDisplay.textContent = "Total: $" + total.toFixed(2);
+
+  cartBox.appendChild(totalDisplay);
+
+}
+
+function clearCart() {
+
+  cart = [];
+
+  updateCart();
+
+}
+
+
+// SEND ORDER TO WHATSAPP
+
+function sendOrder(event) {
+
+  event.preventDefault();
+
+  if (cart.length === 0) {
+
+    alert("Please add at least one shoe to your basket.");
+
+    return;
+
+  }
+
+  const name = document.getElementById("customerName").value;
+  const phone = document.getElementById("customerPhone").value;
+  const country = document.getElementById("country").value;
+  const address = document.getElementById("address").value;
+  const delivery = document.getElementById("delivery").value;
+  const notes = document.getElementById("notes").value;
+
+  const total = cart.reduce((sum, item) => sum + item.price, 0);
+
+  const itemList = cart.map((item, index) =>
+    (index + 1) + ". " + item.name +
+    " - $" + item.price.toFixed(2)
+  ).join("\n");
+
+  const message = `
+HELLO TMT WHOLESALE AND RETAIL!
+
+ONLINE ORDER
+----------------------------
+
+Customer Name: ${name}
+
+Contact Number: ${phone}
+
+Country: ${country}
+
+Delivery Address: ${address}
+
+Delivery Method: ${delivery}
+
+ORDERED PRODUCTS:
+
+${itemList}
+
+TOTAL: $${total.toFixed(2)}
+
+Additional Information:
+${notes}
+
+Please confirm product availability,
+shoe sizes, prices and delivery arrangements.
+
+Thank you!
+  `;
+
+  const whatsappURL =
+    "https://wa.me/263774821410?text=" +
+    encodeURIComponent(message);
+
+  window.open(whatsappURL, "_blank");
+
+}
+
+</script>
+
+</body>
+</html>
